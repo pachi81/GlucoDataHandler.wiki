@@ -1,0 +1,1 @@
+To receive values from Eversense, you can use the notification reader source of GDH or use [ESEL](https://github.com/BernhardRo/Esel) either in companion mode (reading notification) or connected to the patched Eversense app.

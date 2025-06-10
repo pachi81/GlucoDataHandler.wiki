@@ -7,7 +7,7 @@
 # Apps
 * [FreeStyle Libre App](./FreeStyle-Libre-App)
 * [Dexcom App](./Dexcom-App)
-* Juggluco
+* [Juggluco](./Juggluco)
 * xDrip+
-* AAPS
+* [Android APS](./Android-APS-(AAPS))
 * Dexcom App

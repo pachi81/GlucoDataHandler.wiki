@@ -1,6 +1,6 @@
-# Sensors
-## Libre 2(+)
-## Libre 3(+)
+## Sensors
+### Libre 2(+)
+### Libre 3(+)
 
-# Apps
-## [FreeStyle Libre App](./FreeStyle-Libre-App)
+## Apps
+### [FreeStyle Libre App](./FreeStyle-Libre-App)

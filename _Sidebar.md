@@ -1,3 +1,3 @@
-# [Home](https://github.com/pachi81/GlucoDataHandler/wiki)
+# [Home](./)
 ## Apps
 ### [FreeStyle Libre App](./FreeStyle-Libre-App)

@@ -5,7 +5,7 @@
 * Dexcom G7
 
 # Apps
-* FreeStyle Libre App
+* [FreeStyle Libre App](./FreeStyle-Libre-App)
 * Juggluco
 * xDrip+
 * AAPS

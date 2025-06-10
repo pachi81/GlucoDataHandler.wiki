@@ -1,3 +1,4 @@
-# [Home](./)
-## Apps
-### [FreeStyle Libre App](./FreeStyle-Libre-App)
+# Apps
+## [FreeStyle Libre App](./FreeStyle-Libre-App)
+
+# Sensors

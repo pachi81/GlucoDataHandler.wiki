@@ -1,6 +1,7 @@
 # Sensors
-* FreeStyle Libre 2(+)
-* FreeStyle Libre 3(+)
+* FreeStyle Libre 2/3(+):
+  * LibreLinkUp Follower
+  * [Juggluco](./Juggluco)
 * Dexcom G6
 * Dexcom G7
 * Medtrum

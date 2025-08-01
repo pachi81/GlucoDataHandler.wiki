@@ -3,14 +3,15 @@
   * [LibreLinkUp](./LibreLinkUp)
   * [Juggluco](./Juggluco)
   * [Diabox](./Diabox)
+  * [xDrip+](./xDrip) (-> Libre 2(+) via [OOP2](https://xdrip.readthedocs.io/en/latest/use/OOP/#oop2))
 * Dexcom G6
   * [Dexcom Share](./Dexcom-Share)
   * [Dexcom BYODA](./Dexcom-BYODA)
-  * [xDrip+](./xDrip)
+  * [xDrip+](./xDrip) (-> [xDrip+ docu](https://navid200.github.io/xDrip/docs/Starting-G6.html))
   * [Notification Reader](./Notification-Reader)
 * Dexcom G7/ONE+
   * [Dexcom Share](./Dexcom-Share)
-  * [xDrip+](./xDrip)
+  * [xDrip+](./xDrip) (-> [xDrip+ docu](https://navid200.github.io/xDrip/docs/Dexcom/G7.html))
   * [Juggluco](./Juggluco)
   * [Notification Reader](./Notification-Reader)
 * Medtrum

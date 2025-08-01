@@ -20,6 +20,8 @@
   * [Notification Reader](./Notification-Reader)
 * CamAPS FX
   * [Notification Reader](./Notification-Reader)
+* Omnipod 5
+  * [Notification Reader](./Notification-Reader)
 
 
 If you miss a source or sensor, please feel free to contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)

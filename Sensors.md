@@ -1,4 +1,4 @@
-# Supported sensors and the possible sources
+# Supported sensors and compatible sources
 * FreeStyle Libre 2/3(+):
   * [LibreLinkUp](./LibreLinkUp)
   * [Juggluco](./Juggluco)

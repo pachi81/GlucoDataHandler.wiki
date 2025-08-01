@@ -2,6 +2,7 @@
 ### Sources:
 * [LibreLinkUp](./LibreLinkUp)
 * [Dexcom Share](./Dexcom-Share)
+* [EasyFollow](./EasyFollow)
 * [Juggluco](./Juggluco)
 * [xDrip+](./xDrip)
 * [Dexcom BYODA](./Dexcom-BYODA)

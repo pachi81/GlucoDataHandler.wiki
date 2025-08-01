@@ -16,7 +16,7 @@
 * Medtrum
   * [EasyFollow/EaysView](./EasyFollow)
 * Medtronic
-  * [xDrip+](./xDrip) (-> CareLink Follower)
+  * [xDrip+](./xDrip) (-> [CareLink Follower](https://xdrip.readthedocs.io/en/latest/install/carelinkfollow/))
   * [Notification Reader](./Notification-Reader)
 * CamAPS FX
   * [Notification Reader](./Notification-Reader)

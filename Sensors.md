@@ -13,7 +13,7 @@
   * Notification Reader
 * Medtrum
   * EasyFollow/EaysView
-* Medtronic MiniMed
+* Medtronic
   * [xDrip+](./xDrip) (-> CareLink Follower)
   * Notification Reader
 * CamAPS FX

@@ -1,9 +1,10 @@
-# [Sensors](./Sensors)
-# Sources
+### [Sensors](./Sensors)
+### Sources:
 * [LibreLinkUp](./LibreLinkUp)
-* [Dexcom App](./Dexcom-App)
+* [Dexcom Share](./Dexcom-Share)
 * [Juggluco](./Juggluco)
 * [xDrip+](./xDrip)
-* [Android APS](./Android-APS-(AAPS))
 * [Dexcom BYODA](./Dexcom-BYODA)
-* Notification Reader
+* [ESEL](./Esel)
+* [Android APS](./Android-APS-(AAPS))
+* [Notification Reader](./Notification-Reader)

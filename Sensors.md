@@ -8,7 +8,7 @@
   * [Dexcom BYODA](./Dexcom-BYODA)
   * [xDrip+](./xDrip)
   * [Notification Reader](./Notification-Reader)
-* Dexcom G7
+* Dexcom G7/ONE+
   * [Dexcom Share](./Dexcom-Share)
   * [xDrip+](./xDrip)
   * [Juggluco](./Juggluco)

@@ -1,5 +1,3 @@
-# Dexcom Share
-
 To receive data from Dexcom Share:
 
 In the **Dexcom App**:

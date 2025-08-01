@@ -23,5 +23,6 @@
 * Omnipod 5
   * [Notification Reader](./Notification-Reader)
 
+[xDrip+](./xDrip) also supports more data sources and can be used as source for GlucoDataHandler. Please check out [data sources](https://xdrip.readthedocs.io/en/latest/install/datasource/) of xDrip+!
 
 If you miss a source or sensor, please feel free to contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)

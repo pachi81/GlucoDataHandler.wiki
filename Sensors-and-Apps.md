@@ -3,6 +3,9 @@
 * FreeStyle Libre 3(+)
 * Dexcom G6
 * Dexcom G7
+* Medtrum
+* Medtronic MiniMed -> Notification
+* CamAPS FX
 
 # Apps
 * [FreeStyle Libre App](./FreeStyle-Libre-App)

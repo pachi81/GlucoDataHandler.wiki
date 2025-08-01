@@ -2,6 +2,7 @@
 * FreeStyle Libre 2/3(+):
   * [LibreLinkUp](./LibreLinkUp)
   * [Juggluco](./Juggluco)
+  * [Diabox](./Diabox)
 * Dexcom G6
   * [Dexcom Share](./Dexcom-Share)
   * [Dexcom BYODA](./Dexcom-BYODA)
@@ -10,6 +11,7 @@
 * Dexcom G7
   * [Dexcom Share](./Dexcom-Share)
   * [xDrip+](./xDrip)
+  * [Juggluco](./Juggluco)
   * [Notification Reader](./Notification-Reader)
 * Medtrum
   * [EasyFollow/EaysView](./EasyFollow)
@@ -18,3 +20,6 @@
   * [Notification Reader](./Notification-Reader)
 * CamAPS FX
   * [Notification Reader](./Notification-Reader)
+
+
+If you miss a source or sensor, please feel free to contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)

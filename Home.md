@@ -1,7 +1,5 @@
-Welcome to the GlucoDataHandler wiki!
+### Welcome to the **GlucoDataHandler** wiki!
 
-I will use this wiki to create an overview for sensors and Android apps and how they can be used with GDH.
+Here you will find out, what sources are supported by GDH and which sensor can be used with which source.
 
-This page is in development at the moment, and it will take some time...
-
-[Sensors](./Sensors)
+Just check out [Sensors](./Sensors)!

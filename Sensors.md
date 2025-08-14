@@ -22,7 +22,12 @@
 * CamAPS FX
   * [Notification Reader](./Notification-Reader)
 * Omnipod 5
-  * [Notification Reader](./Notification-Reader)
+  * [Notification Reader](./Notification-Reader) for IOB
+* Tandem
+  * ??? don´t know yet, please provide me information about
+* Accu-Chek
+  * there is no known interface, neither cloud sharing or statusbar notification, this app is completely closed and can not access from other apps
+  * checkout xDrip+, if there is already a solution to connect the sensor direct to xDrip+
 
 [xDrip+](./xDrip) also supports more data sources and can be used as source for GlucoDataHandler. Please check out [data sources](https://xdrip.readthedocs.io/en/latest/install/datasource/) of xDrip+!
 

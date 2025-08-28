@@ -15,7 +15,7 @@
   * [Juggluco](./Juggluco)
   * [Notification Reader](./Notification-Reader)
 * Stelo
-  * [xDrip+](./xDrip) (-> [xDrip+ docu]
+  * [xDrip+](./xDrip) (-> [xDrip+ docu](https://navid200.github.io/xDrip/docs/Dexcom/G7.html))
 * Medtrum
   * [EasyFollow/EaysView](./EasyFollow)
 * Medtronic

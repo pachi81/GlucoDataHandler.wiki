@@ -3,7 +3,7 @@
   * [LibreLinkUp](./LibreLinkUp)
   * [Juggluco](./Juggluco)
   * [Diabox](./Diabox)
-  * [xDrip+](./xDrip) (-> Libre 2(+) via [OOP2](https://xdrip.readthedocs.io/en/latest/use/OOP/#oop2))
+  * [xDrip+](./xDrip) (-> Libre 2(+) via [OOP2](https://navid200.github.io/xDrip/docs/Libre/Libre_Setup.html))
 * Dexcom G6
   * [Dexcom Share](./Dexcom-Share)
   * [Dexcom BYODA](./Dexcom-BYODA)
@@ -31,6 +31,6 @@
   * there is no known interface, neither cloud sharing or statusbar notification, this app is completely closed and can not access from other apps
   * checkout xDrip+, if there is already a solution to connect the sensor direct to xDrip+
 
-[xDrip+](./xDrip) also supports more data sources and can be used as source for GlucoDataHandler. Please check out [data sources](https://xdrip.readthedocs.io/en/latest/install/datasource/) of xDrip+!
+[xDrip+](https://navid200.github.io/xDrip/) also supports more data sources and can be used as [source for GlucoDataHandler]](./xDrip).
 
 If you miss a source or sensor, please feel free to contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)

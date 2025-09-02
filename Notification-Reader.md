@@ -7,7 +7,6 @@ If the app provides a statusbar notification showing the value, GDH may can read
 * select "Application" showing the statusbar notification
 * enable notification reader
 * grant permission to read notifications
-* enable notification reader again after granting permission
 
 
 In case of problems or the notification reader does not work as expected, please contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)

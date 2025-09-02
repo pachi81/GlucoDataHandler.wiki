@@ -31,6 +31,6 @@
   * there is no known interface, neither cloud sharing or statusbar notification, this app is completely closed and can not access from other apps
   * checkout xDrip+, if there is already a solution to connect the sensor direct to xDrip+
 
-[xDrip+](https://navid200.github.io/xDrip/) also supports more data sources and can be used as [source for GlucoDataHandler]](./xDrip).
+[xDrip+](https://navid200.github.io/xDrip/) also supports more data sources and can be used as [source for GlucoDataHandler](./xDrip).
 
 If you miss a source or sensor, please feel free to contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)

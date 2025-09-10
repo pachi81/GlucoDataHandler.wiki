@@ -25,11 +25,10 @@
   * [Notification Reader](./Notification-Reader)
 * Omnipod 5
   * [Notification Reader](./Notification-Reader) for IOB
+* Accu-Chek
+  * [Juggluco](./Juggluco) (for more information check [changelog of Juggluco](https://www.juggluco.nl/Juggluco/changes.html#end) starting with version 10.2.0)
 * Tandem
   * ??? don´t know yet, please provide me information about
-* Accu-Chek
-  * there is no known interface, neither cloud sharing or statusbar notification, this app is completely closed and can not access from other apps
-  * checkout xDrip+, if there is already a solution to connect the sensor direct to xDrip+
 
 [xDrip+](https://navid200.github.io/xDrip/) also supports more sensors and data sources and can be used as [source for GlucoDataHandler](./xDrip).
 

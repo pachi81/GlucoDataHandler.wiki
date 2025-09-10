@@ -14,10 +14,8 @@ To connect your sensor to Juggluco, please check out [user manual](https://www.j
 
 <img src='https://github.com/pachi81/GlucoDataHandler/blob/master/images/broadcast.png' width=700>
 
-### Extended information from Juggluco
-To get extended information, like sensor age, missed data and IOB, you can enable webserver support in Juggluco and GDH.
-
-To enable webserver in Juggluco:
+### To enable webserver in Juggluco:
+To get extended information, like sensor age, missed data and IOB, you can enable webserver support in Juggluco and GDH:
 * open Juggluco
 * go to `Settings`
 * open `Exchange data`
@@ -26,7 +24,8 @@ To enable webserver in Juggluco:
 * do NOT set `api_secret` and `Use SSL`!
 * optional: enable `Local only`
 
-To receive IOB from Juggluco:
+### To receive IOB from Juggluco:
+* enable [webserver in Juggluco](#to-enable-webserver-in-juggluco)
 * open Juggluco
 * go to `Settings`
 * open `Display`

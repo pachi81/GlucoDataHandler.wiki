@@ -1,4 +1,4 @@
-To connect you sensor to Juggluco, please check out [user manual](https://www.juggluco.nl/Jugglucohelp/introhelp.html?lang=en) or [changelog](https://www.juggluco.nl/Juggluco/changes.html#end) of Juggluco.
+To connect your sensor to Juggluco, please check out [user manual](https://www.juggluco.nl/Jugglucohelp/introhelp.html?lang=en) or [changelog](https://www.juggluco.nl/Juggluco/changes.html#end) of Juggluco.
 
 [Video Tutorial](https://youtu.be/evS5rXDiciY?si=DTxlGYhYm-nNboHl) for connecting Freestyle Libre to Juggluco.
 

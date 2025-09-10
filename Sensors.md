@@ -23,10 +23,12 @@
   * [Notification Reader](./Notification-Reader)
 * CamAPS FX
   * [Notification Reader](./Notification-Reader)
-* Omnipod 5
-  * [Notification Reader](./Notification-Reader) for IOB
 * Accu-Chek
   * [Juggluco](./Juggluco) (for more information check [changelog of Juggluco](https://www.juggluco.nl/Juggluco/changes.html#end) starting with version 10.2.0)
+* Sibionics GS1Sb
+  * [Juggluco](./Juggluco)
+* Omnipod 5
+  * [Notification Reader](./Notification-Reader) for IOB
 * Tandem
   * ??? don´t know yet, please provide me information about
 

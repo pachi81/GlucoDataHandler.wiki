@@ -1,4 +1,4 @@
-# Supported sensors and compatible sources
+# Supported sensors
 * FreeStyle Libre 2/3(+):
   * [LibreLinkUp](./LibreLinkUp)
   * [Juggluco](./Juggluco)
@@ -14,6 +14,9 @@
   * [xDrip+](./xDrip) (-> [xDrip+ docu](https://navid200.github.io/xDrip/docs/Dexcom/G7.html))
   * [Juggluco](./Juggluco)
   * [Notification Reader](./Notification-Reader)
+* Eversense
+  * [Notification Reader](./Notification-Reader)
+  * [ESEL](https://github.com/BernhardRo/Esel)
 * Stelo
   * [xDrip+](./xDrip) (-> [xDrip+ docu](https://navid200.github.io/xDrip/docs/Dexcom/G7.html))
 * Medtrum
@@ -32,8 +35,10 @@
 * Tandem
   * ??? don´t know yet, please provide me information about
 
-[xDrip+](https://navid200.github.io/xDrip/) also supports more sensors and data sources and can be used as [source for GlucoDataHandler](./xDrip).
+# Compatible sources
 
-Also it is possible to connect GlucoDataHandler to **_Nightscout_** as follower.
+* [xDrip+](https://navid200.github.io/xDrip/) also supports more sensors and data sources and can be used as [source for GlucoDataHandler](./xDrip).
+* Nightscout (with IOB and COB support)
+* [AndroidAPS](./AndroidAPS)
 
 If you miss a source or sensor, please feel free to contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)

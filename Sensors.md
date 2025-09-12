@@ -35,9 +35,9 @@
 * Tandem
   * ??? don´t know yet, please provide me information about
 
-# Compatible sources
+# Other compatible sources
 
-* [xDrip+](https://navid200.github.io/xDrip/) also supports more sensors and data sources and can be used as [source for GlucoDataHandler](./xDrip).
+* [xDrip+](./xDrip) also supports more sensors and data sources
 * Nightscout (with IOB and COB support)
 * [AndroidAPS](./Android-APS-(AAPS))
 

@@ -1,4 +1,4 @@
-xDrip+ provides three options to connect to GDH. The first two also supports IoB values from xDrip+.
+[xDrip+](https://navid200.github.io/xDrip/) provides three options to connect to GDH. The first two also supports IoB values from xDrip+.
 
 ## Broadcast Service API
 If you are using xDrip+ to receive glucose values, open xDrip+, go to setting and select Inter-app settings

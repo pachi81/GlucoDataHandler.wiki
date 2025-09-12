@@ -39,6 +39,6 @@
 
 * [xDrip+](https://navid200.github.io/xDrip/) also supports more sensors and data sources and can be used as [source for GlucoDataHandler](./xDrip).
 * Nightscout (with IOB and COB support)
-* [AndroidAPS](./AndroidAPS)
+* [AndroidAPS](./Android-APS-(AAPS))
 
 If you miss a source or sensor, please feel free to contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)

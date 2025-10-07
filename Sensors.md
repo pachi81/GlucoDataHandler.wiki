@@ -33,7 +33,7 @@
 * Omnipod 5
   * [Notification Reader](./Notification-Reader) for IOB
 * Signos
-  * [Notification Reader](./Notification-Reader) (will not work in version 2.1, please contact me, if you are interested)
+  * [Notification Reader](./Notification-Reader)
 * Tandem
   * ??? don´t know yet, please provide me information about
 

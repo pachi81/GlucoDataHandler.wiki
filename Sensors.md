@@ -27,7 +27,7 @@
 * CamAPS FX
   * [Notification Reader](./Notification-Reader)
 * Accu-Chek SmartGuide (Roche)
-  * [Juggluco](./Juggluco) (for more information check [changelog of Juggluco](https://www.juggluco.nl/Juggluco/changes.html#end) starting with version 10.2.0) NOTE: it seems to work in parallel with the normal SmartGuide App, so you can use both apps at the same time.
+  * [Juggluco](./Juggluco) (NOTE: it seems to work in parallel with the normal SmartGuide App, so you can use both apps at the same time)
 * Sibionics GS1Sb
   * [Juggluco](./Juggluco)
 * Omnipod 5

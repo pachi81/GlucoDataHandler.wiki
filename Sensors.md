@@ -26,6 +26,8 @@
   * [Notification Reader](./Notification-Reader)
 * CamAPS FX
   * [Notification Reader](./Notification-Reader)
+* Gluroo
+  * [Notification Reader](./Notification-Reader)
 * Accu-Chek SmartGuide (Roche)
   * [Juggluco](./Juggluco) (NOTE: it seems to work in parallel with the normal SmartGuide App, so you can use both apps at the same time)
 * Sibionics GS1Sb

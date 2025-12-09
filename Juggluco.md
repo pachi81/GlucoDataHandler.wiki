@@ -1,3 +1,8 @@
+## Navigation Path to This Source
+3-dot menu > Sources > Local applications > Juggluco
+
+[<img src="https://github.com/pachi81/GlucoDataHandler/blob/master/images/playstore/phone_source_local.png" width="150">](https://github.com/pachi81/GlucoDataHandler/blob/master/images/playstore/phone_source_local.png)
+
 ## Connect Sensor to Juggluco
 To connect your sensor to Juggluco, please check out [wiki](https://github.com/j-kaltes/Juggluco/wiki/Sensors) or [user manual](https://www.juggluco.nl/Juggluco/sensors/) of Juggluco.
 

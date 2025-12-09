@@ -1,6 +1,8 @@
 ## Navigation Path to This Source
 3-dot menu > Sources > Cloud Services > Medtrum
 
+[<img src="https://github.com/pachi81/GlucoDataHandler/blob/master/images/playstore/phone_source_cloud.png" width="150">](https://raw.githubusercontent.com/pachi81/GlucoDataHandler/master/images/playstore/phone_source_cloud.png)
+
 ## How to
 
 To receive data as Medtrum follower:

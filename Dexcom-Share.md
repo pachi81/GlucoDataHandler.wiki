@@ -1,3 +1,10 @@
+## Navigation Path to This Source
+3-dot menu > Sources > Cloud Services > Dexcom Share
+
+<img src='https://github.com/pachi81/GlucoDataHandler/blob/master/images/playstore/phone_source_cloud.png' width=150>
+
+## How to
+
 Dexcom is using Dexcom Share to share its data:
 
 To receive data from Dexcom Share:

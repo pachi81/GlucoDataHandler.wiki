@@ -1,3 +1,10 @@
+## Navigation Path to This Source
+3-dot menu > Sources > Cloud Services > LibreLinkUp
+
+<img src='https://github.com/pachi81/GlucoDataHandler/blob/master/images/playstore/phone_source_cloud.png' width=150>
+
+## How to
+
 The FreeStyle Libre App shares its data using LibreLinkUp:
 
 [Video Tutorial](https://youtu.be/YRs9nY4DgnA?si=v108UhnBNfQSeK2I)

@@ -23,7 +23,7 @@
   * [EasyFollow/EaysView](./EasyFollow)
 * Medtronic
   * [xDrip+](./xDrip) (CareLink Follower)
-  * [Notification Reader](./Notification-Reader)
+  * [Notification Reader](./Notification-Reader) (please use this regex for glucose value: `(?:^|\s)(\d*\.?\d+)(?=\s|\p{S}|$) (mg|mmol)` and this one for IOB: `(\d*\.?\d+)\s?[UuE]`)
 * CamAPS FX
   * [Notification Reader](./Notification-Reader)
 * Gluroo

@@ -4,10 +4,11 @@ If the app provides a statusbar notification showing the value, GDH may can read
 * open GlucoDataHandler
 * open 3 dot menu and select "Sources"
 * open "Notification Reader (Beta)"
-* select "Application" showing the statusbar notification
-* enable notification reader
+* open "Read glucose value"
+* select "Application" showing value in the statusbar notification
+* go back and enable notification reader
 * grant permission to read notifications
-* optional: if you have a notification showing IOB value, you can also select this "Application" to read IOB values
+* optional: if you have a notification showing IOB and/or COB value, you can also select this application in "Read IOB/COB value"
 
 ## Medtronic notification
 For Medtronic notifications use this regex for glucose value: 

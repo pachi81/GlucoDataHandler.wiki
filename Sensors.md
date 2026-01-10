@@ -37,6 +37,8 @@
   * [Notification Reader](./Notification-Reader) for IOB
 * Signos
   * [Notification Reader](./Notification-Reader)
+* LinX
+  * [Notification Reader](./Notification-Reader)
 * Tandem
   * ??? don´t know yet, please provide me information about
 

@@ -2,6 +2,8 @@
 GlucoDataHandler provides an app for Wear OS. 
 You can easily install from [Playstore](https://play.google.com/store/apps/details?id=de.michelinside.glucodatahandler).
 
+For manual installation via Wear Installer 2, check out this [video](https://www.youtube.com/watch?v=eQSAqilCn6s).
+
 **NOTE**: The Wear OS is app is not a standalone app. It still needs the phone version for set it up.
 
 After installation on watch:

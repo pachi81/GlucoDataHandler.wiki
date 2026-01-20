@@ -1,6 +1,4 @@
-### [Sensors](./Sensors)
-### [Watches](./Watches)
-### Sources:
+### [Sensors/Sources](./Sensors):
 * [LibreLinkUp](./LibreLinkUp)
 * [Dexcom Share](./Dexcom-Share)
 * [EasyFollow (Medtrum)](./EasyFollow)
@@ -12,6 +10,6 @@
 * [Android APS](./Android-APS-(AAPS))
 * [Notification Reader](./Notification-Reader)
 
-### Watches:
+### [Watches](./Watches):
 * [Wear OS](./Wear-OS)
 * [WatchDrip+](./WatchDrip)

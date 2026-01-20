@@ -13,4 +13,4 @@
 * [Notification Reader](./Notification-Reader)
 
 ### Watches:
-* [Wear OS](./WearOS)
+* [Wear OS](./Wear-OS)

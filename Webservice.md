@@ -3,7 +3,7 @@ Instead of the xDrip+ web service, you can use the local web service of GDH.
 
 ## Setup
 ### GDH
-* 3-Dot-Menu > Settings > Watches > Garmin-, Fitbit- and Pebble-Watches
+* 3-Dot-Menu > Settings > Watches > Garmin- and Fitbit-Watches
 * Enable "Local web service"
 
 ### Garmin

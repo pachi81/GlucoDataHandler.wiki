@@ -1,7 +1,7 @@
 Supported watches by GlucoDataHandler (GDH):
 
 * [Wear OS](./Wear-OS) 2 and higher watches (using complications)
-* [Garmin](./Webservice#garmin)
+* [Garmin](./Webservice)
 * [Fitbit](./Webservice)
 * [Xiaomi Mi Band](./WatchDrip)
 * [Xiaomi Smart Band](./WatchDrip)

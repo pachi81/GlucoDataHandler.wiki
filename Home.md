@@ -1,5 +1,5 @@
 ### Welcome to the **GlucoDataHandler** wiki!
 
-Here you will find out, what sources are supported by GDH and which sensor can be used with which source.
+In the [Sensors](./Sensors) section you will find information about how to setup your source in GDH.
 
-Just check out [Sensors](./Sensors)!
+In the [Watches](./Watches) section you will find information about how to connect your watch to GDH.

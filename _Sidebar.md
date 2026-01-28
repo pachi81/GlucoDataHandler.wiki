@@ -12,5 +12,8 @@
 
 ### [Watches](./Watches):
 * [Wear OS](./Wear-OS)
-* [WatchDrip+](./WatchDrip)
-* [Webservice](./Webservice)
+* [Garmin](./Webservice)
+* [Fitbit](./Webservice)
+* [Xiaomi Mi Band](./WatchDrip)
+* [Xiaomi Smart Band](./WatchDrip)
+* [Amazfit](./WatchDrip)

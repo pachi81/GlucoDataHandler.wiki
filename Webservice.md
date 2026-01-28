@@ -8,10 +8,10 @@ Instead of the xDrip+ web service, you can use the local web service of GDH.
 
 ### Garmin
 * Use a [watch face](https://apps.garmin.com/search?keywords=xdrip) supporting xDrip+
-* Setup watch face same as for xDrip+, but use the web service of GDH instead of the one from xDrip+
+* Setup watch face same as for xDrip+, but use the [web service](#gdh) of GDH instead of the one from xDrip+
 
 ### Fitbit
 * Download latest [Glance](https://glancewatchface.com/) version
 * Start the [Setup Wizard](https://glancewatchface.com/#setup)
   * Step 2: select xDrip
-  * Step 3: skip xDrip+ part (GDH provides the web service), but use xDrip+ as data source
+  * Step 3: skip xDrip+ part (GDH provides the [web service](#gdh)), but use xDrip+ as data source

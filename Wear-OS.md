@@ -1,5 +1,5 @@
 ## Installation
-GlucoDataHandler provides an app for Wear OS. 
+GlucoDataHandler provides an app for Wear OS starting with version 2. 
 You can easily install from [Playstore](https://play.google.com/store/apps/details?id=de.michelinside.glucodatahandler).
 
 For manual installation via Wear Installer 2, check out this [video](https://www.youtube.com/watch?v=eQSAqilCn6s).

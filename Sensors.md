@@ -35,6 +35,8 @@
   * [Juggluco](./Juggluco)
 * Omnipod 5
   * [Notification Reader](./Notification-Reader) for IOB
+* DiaExpert
+  * [Notification Reader](./Notification-Reader)
 * Signos
   * [Notification Reader](./Notification-Reader)
 * LinX

@@ -1,19 +1,19 @@
 ## Installation
-GlucoDataHandler provides an app for Wear OS starting with version 2. 
-You can easily install from [Playstore](https://play.google.com/store/apps/details?id=de.michelinside.glucodatahandler).
+GlucoDataHandler provides a Wear OS app for devices running Wear OS 2 or newer.  
+You can easily install it from the [Play Store](https://play.google.com/store/apps/details?id=de.michelinside.glucodatahandler).
 
 For manual installation via Wear Installer 2, check out this [video](https://www.youtube.com/watch?v=eQSAqilCn6s).
 
-**NOTE**: The Wear OS is app is not a standalone app. It still needs the phone version for set it up.
+**NOTE:** The Wear OS app is not a standalone app. It still requires the phone app for setup.
 
-After installation on watch:
-* open the app and grant all needed permissions
-* wait for sync with phone version to show values in the app
-  (check connection section in case of errors)
-* customize a watchface and use complications of GDH
+After installation on the watch:
+* Open the app and grant all required permissions
+* Wait for synchronization with the phone app to display values  
+  (check the connection section in case of errors)
+* Customize a watch face and use GDH complications
 
 ## Watch faces
-GDH does not provide an own watch face, but complications, which can be used in all watch faces supporting 3rd party complications.
+GDH does not provide its own watch face, but offers complications that can be used with any watch face supporting third-party complications.
 
 <img src='https://github.com/pachi81/GlucoDataHandler/blob/master/images/playstore/Complications1x1.png' height=300>
 

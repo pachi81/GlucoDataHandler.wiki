@@ -26,5 +26,5 @@ GDH does not provide its own watch face, but offers complications that can be us
 [<img src='https://play-lh.googleusercontent.com/7wsMFHPXMIZzkPmWJtXkk0U4JXzQ9RD8SVu84AdrDqIq8Ed0EzNMPWO_1Ys-IM_d5g=w3840-h2160-rw' height=300>](https://play.google.com/store/apps/dev?id=7197840107055554214)
 
 ### Creative eXtremes watch faces (using [Facer](https://play.google.com/store/apps/details?id=com.jeremysteckling.facerrel))
-[<img src='https://cdn.facer.io/original/da4556bf28ce412fd22706260ff8e037_hero-image.jpg' height=300>](https://beta.facer.io/u/CXWatchFaces)
+[<img src='https://cdn.facer.io/original/8ecd765cd480d46567edb98386ef0435_cover.jpg' height=300>](https://beta.facer.io/u/CXWatchFaces)
 

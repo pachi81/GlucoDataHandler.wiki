@@ -20,8 +20,11 @@ GDH does not provide its own watch face, but offers complications that can be us
 [Here](https://drive.google.com/file/d/19G80pFHuNPu3tY_aw3plXbuBV7p1xCpu/view?usp=drive_link) you will find an example video, how to customize a watch face to change the complications.
 
 ### DMM watch faces
-[<img src='https://play-lh.googleusercontent.com/JuqOeou0lZbbJClgqeM7mSm_NQsTtMNFbu4rdFJT6lV86MdjlnaYyaXy1DbE1AB-mhhI=w3840-h2160-rw' height=300>](https://play.google.com/store/apps/dev?id=6551812103351455972) 
+[<img src='https://play-lh.googleusercontent.com/JuqOeou0lZbbJClgqeM7mSm_NQsTtMNFbu4rdFJT6lV86MdjlnaYyaXy1DbE1AB-mhhI=w3840-h2160-rw' height=300>](https://play.google.com/store/apps/dev?id=6551812103351455972)
 
 ### GDC watch faces
-[<img src='https://play-lh.googleusercontent.com/7wsMFHPXMIZzkPmWJtXkk0U4JXzQ9RD8SVu84AdrDqIq8Ed0EzNMPWO_1Ys-IM_d5g=w3840-h2160-rw' height=300>](https://play.google.com/store/apps/dev?id=7197840107055554214) 
+[<img src='https://play-lh.googleusercontent.com/7wsMFHPXMIZzkPmWJtXkk0U4JXzQ9RD8SVu84AdrDqIq8Ed0EzNMPWO_1Ys-IM_d5g=w3840-h2160-rw' height=300>](https://play.google.com/store/apps/dev?id=7197840107055554214)
+
+### Creative eXtremes watch faces (using [Facer](https://play.google.com/store/apps/details?id=com.jeremysteckling.facerrel))
+[<img src='https://cdn.facer.io/original/da4556bf28ce412fd22706260ff8e037_hero-image.jpg' height=300>](https://beta.facer.io/u/CXWatchFaces)
 

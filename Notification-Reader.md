@@ -10,17 +10,25 @@ If the app provides a statusbar notification showing the value, GDH may can read
 * grant permission to GlucoDataHandler to read notifications
 * optional: if you have a notification showing IOB and/or COB value, you can also select this application in "Read IOB/COB value"
 
+
+In case of problems or the notification reader does not work as expected, please contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)
+
 ## Medtronic notification
-For Medtronic notifications use this regex for glucose value: 
+For Medtronic notifications a workaround is needed (until the next version):
+ 
+* open "Read glucose value"
+* select Regex-Filter
+* replace current value with this one:
 
 ```
 (?:^|\s)(\d*\.?\d+)(?=\s|\p{S}|$) (mg|mmol)
 ```
 
- and this one for IOB: 
+* go back
+* open "Read IOB/COB value"
+* select Regex-Filter
+* replace current value with this one:
 
 ```
 (\d*\.?\d+)\s?[UuE]
 ```
-
-In case of problems or the notification reader does not work as expected, please contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)

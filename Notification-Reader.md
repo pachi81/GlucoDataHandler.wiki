@@ -30,5 +30,5 @@ For Medtronic notifications a workaround is needed (until the next version):
 * replace current value with this one:
 
 ```
-(\d*\.?\d+)\s?[UuE]
+(\d*\.?\d+)\s?[a-fh-z]\b
 ```

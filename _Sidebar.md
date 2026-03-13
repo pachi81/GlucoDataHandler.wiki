@@ -4,6 +4,7 @@
 * [Dexcom Share](./Dexcom-Share)
 * [EasyFollow (Medtrum)](./EasyFollow)
 * [Yuwell Anytime](./Yuwell-Anytime)
+* [Nightscout](./Nightscout)
 
 ## Local applications
 * [Juggluco](./Juggluco)

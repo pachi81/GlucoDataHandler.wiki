@@ -21,6 +21,8 @@
   * [xDrip+](./xDrip) (-> [xDrip+ docu](https://navid200.github.io/xDrip/docs/Dexcom/G7.html))
 * Medtrum
   * [EasyFollow/EaysView](./EasyFollow)
+* Yuwell Anytime
+  * [Yuwell Anytime](./Yuwell-Anytime) 
 * Medtronic
   * [xDrip+](./xDrip) (CareLink Follower)
   * [Notification Reader](./Notification-Reader) (please use this regex for glucose value: `(?:^|\s)(\d*\.?\d+)(?=\s|\p{S}|$) (mg|mmol)` and this one for IOB: `(\d*\.?\d+)\s?[UuE]`)

@@ -2,6 +2,7 @@
 * [LibreLinkUp](./LibreLinkUp)
 * [Dexcom Share](./Dexcom-Share)
 * [EasyFollow (Medtrum)](./EasyFollow)
+* [Yuwell Anytime](./Yuwell-Anytime)
 * [Juggluco](./Juggluco)
 * [xDrip+](./xDrip)
 * [Dexcom BYODA](./Dexcom-BYODA)

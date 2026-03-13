@@ -1,8 +1,11 @@
-### [Sensors/Sources](./Sensors):
+## [Sensors/Sources](./Sensors):
+## Cloud services:
 * [LibreLinkUp](./LibreLinkUp)
 * [Dexcom Share](./Dexcom-Share)
 * [EasyFollow (Medtrum)](./EasyFollow)
 * [Yuwell Anytime](./Yuwell-Anytime)
+
+## Local applications
 * [Juggluco](./Juggluco)
 * [xDrip+](./xDrip)
 * [Dexcom BYODA](./Dexcom-BYODA)
@@ -11,7 +14,7 @@
 * [Android APS](./Android-APS-(AAPS))
 * [Notification Reader](./Notification-Reader)
 
-### [Watches](./Watches):
+## [Watches](./Watches):
 * [Wear OS](./Wear-OS)
 * [Garmin](./Webservice)
 * [Fitbit](./Webservice)

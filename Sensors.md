@@ -25,7 +25,7 @@
   * [Yuwell Anytime](./Yuwell-Anytime) 
 * Medtronic
   * [xDrip+](./xDrip) (CareLink Follower)
-  * [Notification Reader](./Notification-Reader) (please use this regex for glucose value: `(?:^|\s)(\d*\.?\d+)(?=\s|\p{S}|$) (mg|mmol)` and this one for IOB: `(\d*\.?\d+)\s?[UuE]`)
+  * [Notification Reader](./Notification-Reader)
 * CamAPS FX
   * [Notification Reader](./Notification-Reader)
 * Gluroo

@@ -41,7 +41,7 @@
 * Aidex X
   * [Juggluco](./Juggluco)
   * Local broadcast (until version 1.0.17)
-  * [Notification Reader](./Notification-Reader)? (not sure...)
+  * [Notification Reader](./Notification-Reader)
 * Omnipod 5
   * [Notification Reader](./Notification-Reader) for IOB
 * DiaExpert

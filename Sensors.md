@@ -35,6 +35,12 @@
   * [Juggluco](./Juggluco) (NOTE: it seems to work in parallel with the normal SmartGuide App, so you can use both apps at the same time)
 * Sibionics GS1Sb
   * [Juggluco](./Juggluco)
+* CareSens Air CGM
+  * [Juggluco](./Juggluco)
+  * [Notification Reader](./Notification-Reader)
+* Aidex X
+  * [Juggluco](./Juggluco)
+  * Local broadcast (until version 1.0.17)
 * Omnipod 5
   * [Notification Reader](./Notification-Reader) for IOB
 * DiaExpert

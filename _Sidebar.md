@@ -23,5 +23,5 @@
 * [Xiaomi Smart Band](./WatchDrip)
 * [Amazfit](./WatchDrip)
 
-## Support me
-[Support-my-work](./Support-my-work)
+## [Support-my-work](./Support-my-work)
+

@@ -1,3 +1,14 @@
+## ⚠️ Important note regarding LibreLinkUp ⚠️
+Abbott has released version 5, which uses a new, encrypted interface.
+
+If Abbott shuts down the previous interface, communication with GDH (and other third-party apps) will likely be interrupted.
+
+Currently, there is no technical solution to bypass this new encryption.
+
+Questions regarding the future support of essential features like smartwatch integration can only be answered directly by Abbott support.
+
+
+
 ## Navigation Path to This Source
 3-dot menu > Sources > Cloud Services > LibreLinkUp
 

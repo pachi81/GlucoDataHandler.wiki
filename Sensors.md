@@ -33,7 +33,7 @@
   * Nightscout
 * Accu-Chek SmartGuide (Roche)
   * [Juggluco](./Juggluco) (NOTE: it seems to work in parallel with the normal SmartGuide App, so you can use both apps at the same time)
-* Sibionics GS1Sb
+* Sibionics GS1Sb/G3
   * [Juggluco](./Juggluco)
 * CareSens Air CGM
   * [Juggluco](./Juggluco)
@@ -49,6 +49,7 @@
 * Signos
   * [Notification Reader](./Notification-Reader)
 * LinX
+  * [Juggluco](./Juggluco)
   * [Notification Reader](./Notification-Reader)
 * Tandem
   * ??? don´t know yet, please provide me information about

@@ -51,8 +51,8 @@
 * LinX
   * [Juggluco](./Juggluco)
   * [Notification Reader](./Notification-Reader)
-* Tandem
-  * [ControlX2][./ControlX2]
+* Tandem t:slim X2/Mobi pump
+  * [ControlX2](./ControlX2)
 * Lingo
   * Bio-sensor with no sharing option. But it seems, that there will be an integration with *Withins* in the future. If it is available and if there are live-data available in Withins, please contact me, so I can try to implement the interface.
 

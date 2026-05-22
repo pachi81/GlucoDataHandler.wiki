@@ -13,6 +13,7 @@
 * [ESEL](./Esel)
 * [Diabox](./Diabox)
 * [Android APS](./Android-APS-(AAPS))
+* [ControlX2](./ControlX2)
 * [Notification Reader](./Notification-Reader)
 
 ## [Watches](./Watches)

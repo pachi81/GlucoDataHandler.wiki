@@ -2,6 +2,9 @@ Xiaomi Mi Band, Smart Band and Amazfit watches are support by [WatchDrip+](https
 
 GlucoDataHandler (GDH) supports WatchDrip+.
 
+## Supported devices (WatchDrip+ v0.4.4)
+<img src='https://github.com/pachi81/GlucoDataHandler/blob/1a195fa38acfa2fc7d992652f0b238412cbd21d1/images/WatchDrip%2B_v0.4.4.jpg' height=340>
+
 ## Installation
 Install GDH on phone from Playstore.
 

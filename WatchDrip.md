@@ -5,7 +5,7 @@ GlucoDataHandler (GDH) supports WatchDrip+.
 ## Installation
 Install GDH on phone from Playstore.
 
-Checkout [this page](https://www.patreon.com/cw/xdrip_miband) for the latest WatchDrip+ version. (-> [v0.4.3](https://www.dropbox.com/scl/fi/crm43rkq7o0pf45njhb10/WatchDrip_v0.4.3.apk?rlkey=l95dooekgj4tdyehakfy77ysz&st=m592kv1i&dl=0))
+Checkout [this page](https://www.patreon.com/cw/xdrip_miband) for the latest WatchDrip+ version. (-> [v0.4.4](https://www.dropbox.com/scl/fi/79zn3myzy6wfnxe16mvxg/WatchDrip_v0.4.4.apk?rlkey=lt6gvqfau95l3973u7nkt1b57&st=rowokzcr&dl=0))
 
 ## Setup
 ### In GDH

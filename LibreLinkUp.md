@@ -5,6 +5,8 @@ If Abbott shuts down the previous interface, communication with GDH (and other t
 
 Currently, there is no technical solution to bypass this new encryption.
 
+Even if future technical workarounds were discovered, their use may be restricted by the applicable terms of service or other legal and contractual limitations imposed by the service provider.
+
 Questions regarding the future support of essential features like smartwatch integration can only be answered directly by Abbott support.
 
 

@@ -33,13 +33,27 @@ Here is a quick summary of the steps to do:
 * after accept the invitation you do not need the LibreLinkUp App "anymore" and it is very important to stop or uninstall the LibreLinkUp app!!!
 * now you can add your LibreLinkUp account to GlucoDataHandler and activate this source
 
-## IMPORTANT
+## Troubleshooting
 
-The Abbott software causes a lot of troubles, GDH is not responsible for!
+The Abbott software can cause various issues that are beyond GDH's control.
 
-For example, if there are no values in regular interval, the Libre apps stops uploading it every minute. The only solution is to re-install the Libre app (not GDH!).
+### GDH receives new values only every 10–15 minutes
 
-Another problem is, if you are using multiple apps to get data from the Abbott servers (like using LibreLinkUp app and GDH app), GDH sometimes receives errors like 429 (too many requests). It seems Abbott limit the requests to their servers. So it is very important to use only GDH to retrieve the data from their servers.
+If no glucose values are received for an extended period, the Libre app may stop uploading data every minute. As a result, GDH will receive new values only every 10–15 minutes.
+
+The only known solution is to reinstall the Libre app (not GDH!).
+
+### Login errors (Error 429 or Error 2)
+
+If multiple apps access the Abbott servers at the same time (for example, the LibreLinkUp app and GDH), Abbott may reject requests.
+
+This can result in:
+- **Error 429** ("Too Many Requests")
+- **Error 2** (authentication failed, even though the username and password are correct)
+
+Abbott appears to limit requests or invalidate login attempts when multiple applications use the same account simultaneously.
+
+To avoid these issues, it is strongly recommended to use only GDH to access the Abbott servers. Avoid running the LibreLinkUp app or other third-party apps that use the same account at the same time.
 
 ### Recommendation:
 Use [Juggluco](../Juggluco) instead, which is more stable, have less battery usage and provide data for GDH offline!

@@ -19,4 +19,6 @@ In **GlucoDataHandler**:
 
 **Important**: It does not work with a follower account!
 
-You can verify your login data on Dexcom Clarity ([US](https://myaccount.dexcom.com) or [Non-US](https://myaccount.dexcom.eu)), login, scroll to the login section (NOT user-id!!!) and verify your username.
+## Troubleshooting
+
+You can verify your username on the Dexcom Account Management page ([US](https://myaccount.dexcom.com) or [Non-US](https://myaccount.dexcom.eu)). Sign in, scroll down to the Login section (NOT the User ID section!), and check the username listed there.

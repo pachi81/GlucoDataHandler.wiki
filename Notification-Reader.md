@@ -26,4 +26,4 @@ If the permission is already enabled and the notification reader still does not 
 
 ### Other notification reader problems
 
-If the notification reader does not work as expected or you encounter any other problems, please contact me: [[GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)](mailto:GlucoDataHandler@michel-inside.de)
+If the notification reader does not work as expected or you encounter any other problems, please contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)

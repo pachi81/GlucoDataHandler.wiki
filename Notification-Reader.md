@@ -14,8 +14,16 @@ If the app provides a statusbar notification showing the value, GDH may can read
 
 ### Notification reader stops working
 
-Unfortunately, it may happen that Android stops sending notification updates to GDH. If this happens, the only known solution is to reinstall GDH, as I have no control over this system behavior.
+If notification updates are no longer delivered to GDH, first check whether GDH still has permission to access notifications.
+
+On Android, go to:
+
+**Settings → Apps → ⋮ → Special app access → Notification access**
+
+Make sure that **GlucoDataHandler (GDH)** is enabled.
+
+If the permission is already enabled and the notification reader still does not work, the only known solution is to reinstall GDH, as I have no control over this system behavior.
 
 ### Other notification reader problems
 
-If the notification reader does not work as expected or you encounter any other problems, please contact me: [GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)
+If the notification reader does not work as expected or you encounter any other problems, please contact me: [[GlucoDataHandler@michel-inside.de](mailto:GlucoDataHandler@michel-inside.de)](mailto:GlucoDataHandler@michel-inside.de)

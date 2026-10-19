@@ -9,7 +9,10 @@ Even if future technical workarounds were discovered, their use may be restricte
 
 Questions regarding the future support of essential features like smartwatch integration can only be answered directly by Abbott support.
 
-
+> [!NOTE]
+> 🟢 **Current Status:** Everything is up and running. The legacy interface remains active.
+> 
+> 🔍 **Troubleshooting:** If you experience any issues, please refer to the [Troubleshooting](#troubleshooting) section further down on this page.
 
 ## Navigation Path to This Source
 3-dot menu > Sources > Cloud Services > LibreLinkUp

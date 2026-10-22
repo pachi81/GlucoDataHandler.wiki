@@ -9,7 +9,6 @@ Even if future technical workarounds were discovered, their use may be restricte
 
 Questions regarding the future support of essential features like smartwatch integration can only be answered directly by Abbott support.
 
-#### Status
 <a id="librelinkup-state"></a>
 > [!NOTE]
 > 🟢 **Current Status:** Everything is up and running. The legacy interface remains active.
